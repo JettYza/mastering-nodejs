@@ -11,7 +11,7 @@ function subtract(a, b) {
 }
 
 function multiply(a, b) {
-    a *= 2; //assignment op
+    a *= 2; //assignment operator
     return a * b;
 }
 
